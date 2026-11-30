@@ -1,0 +1,10 @@
+lst =[10,20,30,40,50]
+print (lst)
+lst.insert(2,100)
+print (lst)
+lst.insert(6,200)
+print (lst)
+lst.insert(100,80)
+print (lst)
+lst.insert(-100,90)
+print (lst)
