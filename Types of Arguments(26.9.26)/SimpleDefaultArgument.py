@@ -1,5 +1,0 @@
-def wish(name= 'Guest'):
-    print("Hello", name,"Good Evening")
-
-wish()
-wish("Michael")
