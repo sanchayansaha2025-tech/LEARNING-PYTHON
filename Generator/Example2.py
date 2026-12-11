@@ -1,0 +1,5 @@
+tpl=(x*x for x in range(3))
+print(next(tpl))
+print(next(tpl))
+print(next(tpl))
+print(next(tpl))
